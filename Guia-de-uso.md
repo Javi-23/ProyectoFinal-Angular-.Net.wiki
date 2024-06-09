@@ -8,35 +8,6 @@ Esta API desarrollada en .NET proporciona diversas funcionalidades para interact
 
 2. Desde la línea de comandos, navega al directorio raíz del proyecto.
 
-3. Ejecuta el siguiente comando para compilar y ejecutar la aplicación: dotnet run
-
-## Consumir Controladores con Postman
-
-1. Abre Postman en tu computadora.
-
-2. Importa la colección de solicitudes de la API proporcionada en el repositorio del proyecto o crea nuevas solicitudes según sea necesario.
-
-3. Configura la URL base de las solicitudes como `http://localhost:5000` o la URL correspondiente donde esté ejecutándose la API.
-
-4. Envía solicitudes HTTP utilizando los diferentes métodos (GET, POST, PUT, DELETE) y rutas definidas en la API para interactuar con los recursos disponibles.
-
-## Consumir Controladores con Swagger
-
-1. Una vez que el proyecto esté en funcionamiento, abre un navegador web y navega a la siguiente URL: 
-Por supuesto, aquí está la guía de uso en formato Markdown:
-
-markdown
-Copiar código
-# Guía de Uso
-
-Esta API desarrollada en .NET proporciona diversas funcionalidades para interactuar con una red social. A continuación, se detallan los pasos para ejecutar el proyecto y consumir sus controladores utilizando Postman o Swagger:
-
-## Ejecutar el Proyecto
-
-1. Sigue los pasos de la **Guía de Instalación** para clonar el repositorio y configurar la base de datos si aún no lo has hecho.
-
-2. Desde la línea de comandos, navega al directorio raíz del proyecto.
-
 3. Ejecuta el siguiente comando para compilar y ejecutar la aplicación:
 
 dotnet run
