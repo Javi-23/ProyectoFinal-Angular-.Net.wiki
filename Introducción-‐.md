@@ -1,0 +1,2 @@
+
+Este proyecto ha sido desarrollado con Angular y trata sobre la creación de un sitio web de una red social. Angular, conocido por su robustez y flexibilidad, ha permitido construir una interfaz de usuario interactiva y dinámica que ofrece una experiencia de usuario excepcional. A través de este proyecto, se ha implementado una variedad de funcionalidades esenciales para una red social, incluyendo la gestión de usuarios, publicaciones, comentarios, y más.
