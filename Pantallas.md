@@ -1,5 +1,3 @@
-# Pantallas
-
 El proyecto Angular consta de varias pantallas que permiten a los usuarios interactuar con la aplicación de manera efectiva. A continuación, se describen las principales pantallas implementadas:
 
 ## Pantalla de Registro
