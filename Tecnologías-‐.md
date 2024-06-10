@@ -17,6 +17,7 @@ import { MatSelectModule } from '@angular/material/select';
 import { ReactiveFormsModule } from '@angular/forms';
 import { MatDialogModule } from '@angular/material/dialog';
 import { MatSnackBarModule } from '@angular/material/snack-bar';
+```
 
 ## Shared Service
 Para facilitar la comunicación entre diferentes componentes de la aplicación, se ha creado un SharedService. Este servicio compartido permite el intercambio de datos y la coordinación de acciones entre componentes que no están directamente relacionados, mejorando así la modularidad y reutilización del código.
